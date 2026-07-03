@@ -1,5 +1,7 @@
 # HR Analytics: Employee Attrition & Performance Analysis
 
+<img width="765" height="384" alt="Logo2" src="https://github.com/user-attachments/assets/7dda9bef-8a6d-4b1e-91ad-fe5e82666d51" />
+
 ## Overview
 
 This project analyzes employee data to identify the factors that influence employee attrition, evaluate employee performance, and investigate whether promotion waiting time has an impact on performance.
