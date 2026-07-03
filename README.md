@@ -62,18 +62,19 @@ The dataset contains employee-related information such as:
 
 * Performance levels varied across departments and experience levels.
 * There is a strong relationship between the number of training sessions completed last year and employee performance this year.
-* Employees with longer tenure generally demonstrated more stable performance.
+* The average performance rating is 3.15 out of 4 .
 
 ### Promotion Impact
 
-* Extended waiting periods for promotion showed a noticeable relationship with employee performance in specific employee groups.
+* Extended waiting periods for promotion showed a noticeable relationship with employee performance in specific employee roles.
 
 ## Visualizations
 
 The project includes visualizations such as:
 
-* Attrition distribution
-* Attrition by department
+* Employees left by percent salary hike
+* Attrition by job level
+* attrition by satisfaction levels 
 * Performance rating analysis
 * Promotion waiting time vs performance
 * Correlation analysis
