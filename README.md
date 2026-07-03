@@ -43,6 +43,10 @@ The dataset contains employee-related information such as:
 * Python 
 * Power BI
   
+## Dashboard Preview
+
+<img width="1024" height="577" alt="image" src="https://github.com/user-attachments/assets/8d30d666-3c39-45f9-9b1a-c6fee8504579" />
+
 ## Analysis Process
 
 1. Data Cleaning and Preprocessing
